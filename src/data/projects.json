@@ -2,6 +2,18 @@
   {
     "category": "Apps und Code-Lösungen",
     "category_en": "Apps & Code Solutions",
+    "title": "SilbenSpaß",
+    "title_en": "SilbenSpaß",
+    "description": "Ein fröhliches Partyspiel für Handy und Browser: Nenne ein Wort zur angezeigten Silbe und gib das Handy weiter, bevor es **BUMM!** macht. Ohne Installation spielbar, auf Wunsch als App und offline.",
+    "description_en": "A cheerful party game (in German) for phone and browser: name a word with the syllable shown and pass the phone on before it goes **BOOM!** No installation needed, optionally as an app and offline.",
+    "href": "https://github.com/TheDevAlan/SilbenSpass",
+    "date": "2026-11-28",
+    "isNew": true,
+    "wip": false
+  },
+  {
+    "category": "Apps und Code-Lösungen",
+    "category_en": "Apps & Code Solutions",
     "title": "Meine Webseite",
     "title_en": "My Website",
     "description": "Die Webseite, auf der du gerade bist: frisch überarbeitet mit neuem Design und klarerer Struktur, zweisprachig in Deutsch und Englisch und mit Hell- und Dunkelmodus. Gebaut mit Astro, gehostet auf GitHub Pages.",
@@ -20,7 +32,7 @@
     "description_en": "Count roundnet points on your wrist, analyze your game on your phone: the Wear OS app scores matches by RRR25 rules, the Android app archives them and shows win rate, clutch performance and head-to-head records. Currently in alpha.",
     "href": "https://github.com/TheDevAlan/RoundnetStats",
     "date": "2026-08-01",
-    "isNew": true,
+    "isNew": false,
     "wip": false
   },
   {
@@ -32,7 +44,7 @@
     "description_en": "INI:GO combines a focus timer and a daily wellbeing tracker in one app: Pomodoro and deep-work modes, break prompts, daily check-in and a yearly heatmap. Free in the Microsoft Store – no subscription, account, ads or cloud.",
     "href": "https://apps.microsoft.com/detail/9pf710pr20zb?hl=de-DE&gl=DE",
     "date": "2026-06-02",
-    "isNew": true,
+    "isNew": false,
     "wip": false
   },
   {
