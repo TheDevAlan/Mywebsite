@@ -1,7 +1,7 @@
 ---
 title: "Carry Less, Not Do More"
 description: "AI is sold as a productivity machine. Its most underrated benefit may be helping us carry less."
-pubDate: 2026-12-20
+pubDate: 2026-11-20
 ---
 
 Almost all the talk about AI treats it as a productivity machine: write faster, get more done, produce more output. Its most underrated benefit may lie somewhere else. It may not help us do more so much as help us carry less.

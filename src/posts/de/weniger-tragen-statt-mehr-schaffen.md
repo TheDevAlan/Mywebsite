@@ -1,7 +1,7 @@
 ---
 title: "Weniger tragen statt mehr schaffen"
 description: "KI wird als Produktivitätsmaschine gehandelt. Ihr unterschätztester Nutzen liegt vielleicht darin, weniger mit sich herumzutragen."
-pubDate: 2026-12-20
+pubDate: 2026-11-20
 ---
 
 Über KI wird fast nur als Produktivitätsmaschine gesprochen: schneller schreiben, mehr erledigen, mehr Output. Vielleicht liegt ihr unterschätztester Nutzen woanders. Sie hilft nicht unbedingt dabei, mehr zu schaffen, sondern weniger mit sich herumzutragen.
